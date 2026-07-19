@@ -1,8 +1,11 @@
 import "./styles.css";
+import { createHomePage } from "./home.js";
 
 const content = document.querySelector("#content");
 
-const heading = document.createElement("h1");
-heading.textContent = "wow this is working ";
+const homeBtn = document.querySelector("#home-btn");
+homeBtn.addEventListener("click", () => {
+    content.textContent = "";
+    content.appendChild(createHomePage());
+})
 
-content.appendChild(heading);
