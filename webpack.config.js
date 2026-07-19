@@ -10,6 +10,7 @@ module.exports = {
     filename: "main.js",
     path: path.resolve(__dirname, "dist"),
     clean: true,
+    publicPath: "https://github.com/Lucky-Graduated/resturant-page-odin.git",
   },
 
   devServer: {
