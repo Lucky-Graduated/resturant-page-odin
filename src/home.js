@@ -12,7 +12,7 @@ export function createHomePage() {
         "Lorem ipsum dolor sit amet consectetur adipisicing elit. Rerum sequi commodi vero architecto asperiores ut quisquam? Ipsum saepe rem velit, nostrum praesentium est quos illum impedit culpa cumque blanditiis sint.";
 
     const hours = document.createElement("p");
-    hours.textContent = "🕒 Open: 10:00 AM – 10:00 PM";
+    hours.textContent = "🕒 Open: 10:00 AM - 10:00 PM";
 
     const address = document.createElement("p");
     address.textContent = "📍 123 Odin Street, Kanpur";
